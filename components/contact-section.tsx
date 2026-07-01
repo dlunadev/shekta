@@ -7,7 +7,7 @@ const contactInfo = [
   {
     icon: MapPin,
     label: "Ubicación",
-    value: "Rivadavia 3188\nMar del Plata, Argentina",
+    value: "Brown esq. Dorrego\nMar del Plata, Argentina",
     href: null,
   },
   {
