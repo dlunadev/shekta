@@ -10,9 +10,9 @@ const products = [
     image: "/placeholder.svg",
   },
   {
-    name: "Studs de Oro",
-    description: "Oro 14k y 18k disponible",
-    price: "Desde $45",
+    name: "Studs de Titanio",
+    description: "Hipoalergénicos, disponibles en varios colores",
+    price: "Desde $20",
     image: "/placeholder.svg",
   },
   {

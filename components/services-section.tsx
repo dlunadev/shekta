@@ -25,7 +25,7 @@ const services = [
   {
     icon: Award,
     title: "Joyería Premium",
-    description: "Materiales de alta calidad: titanio, oro, acero quirúrgico. Diseños exclusivos y piezas personalizadas.",
+    description: "Materiales de alta calidad: titanio y acero quirúrgico. Diseños exclusivos y piezas personalizadas.",
     color: "from-amber-500/15 to-amber-500/5",
   },
 ]
