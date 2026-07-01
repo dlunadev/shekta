@@ -102,7 +102,7 @@ export function HeroSection() {
 
             <button
               onClick={() => scrollToSection("portfolio")}
-              className="self-start text-foreground/25 hover:text-primary transition-colors duration-300 animate-float mt-4"
+              className="self-center lg:self-start text-foreground/25 hover:text-primary transition-colors duration-300 animate-float mt-4"
               aria-label="Scroll"
             >
               <ArrowDown size={24} />

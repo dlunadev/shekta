@@ -44,7 +44,7 @@ export function ServicesSection() {
         <div className="max-w-6xl mx-auto space-y-14">
           <div ref={headingRef} className="text-center space-y-3">
             <p className="text-primary text-xs tracking-[0.3em] uppercase font-semibold">Lo que hacemos</p>
-            <h2 className="text-4xl md:text-5xl font-bold tracking-tight">Nuestros Servicios</h2>
+            <h2 className="text-4xl md:text-5xl font-bold tracking-tight">Mis Servicios</h2>
             <p className="text-foreground/50 max-w-md mx-auto leading-relaxed">
               Profesionalismo y calidad en cada detalle. Tu seguridad es nuestra prioridad.
             </p>
