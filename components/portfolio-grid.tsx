@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, useRef, useEffect } from "react"
+import { useRef, useEffect } from "react"
 import gsap from "gsap"
 import { useRevealOnScroll } from "@/hooks/use-reveal-on-scroll"
 
@@ -14,13 +14,8 @@ const portfolioItems = [
 ]
 
 export function PortfolioGrid() {
-  const [filter, setFilter] = useState("Todos")
   const gridRef = useRef<HTMLDivElement>(null)
   const headingRef = useRevealOnScroll<HTMLDivElement>({ y: 40, duration: 0.8 })
-  const filtersRef = useRevealOnScroll<HTMLDivElement>({ y: 20, stagger: 0.08, duration: 0.5 })
-
-  const categories = ["Todos", "Oreja", "Nariz", "Labio"]
-  const filteredItems = filter === "Todos" ? portfolioItems : portfolioItems.filter((i) => i.category === filter)
 
   useEffect(() => {
     if (!gridRef.current) return
@@ -30,7 +25,7 @@ export function PortfolioGrid() {
       { y: 40, opacity: 0, scale: 0.97 },
       { y: 0, opacity: 1, scale: 1, stagger: 0.07, duration: 0.55, ease: "power3.out" }
     )
-  }, [filter])
+  }, [])
 
   return (
     <section id="portfolio" className="py-28">
@@ -44,24 +39,9 @@ export function PortfolioGrid() {
             </p>
           </div>
 
-          <div ref={filtersRef} className="flex flex-wrap justify-center gap-2">
-            {categories.map((cat) => (
-              <button
-                key={cat}
-                onClick={() => setFilter(cat)}
-                className={`px-5 py-2 rounded-full text-sm font-medium transition-all duration-200 ${
-                  filter === cat
-                    ? "bg-primary text-primary-foreground shadow-lg shadow-primary/25"
-                    : "glass text-foreground/60 hover:text-foreground hover:bg-white/08"
-                }`}
-              >
-                {cat}
-              </button>
-            ))}
-          </div>
 
           <div ref={gridRef} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            {filteredItems.map((item) => (
+            {portfolioItems.map((item) => (
               <div
                 key={item.id}
                 className="portfolio-card group relative overflow-hidden rounded-2xl glass-card glass-shimmer glow-primary-hover transition-all duration-300 hover:-translate-y-1"
